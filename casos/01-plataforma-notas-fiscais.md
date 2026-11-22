@@ -1,5 +1,7 @@
 # Plataforma de notas fiscais
 
+> **Código, documentação técnica e demonstração:** [github.com/Taveshu19/plataforma-notas-fiscais](https://github.com/Taveshu19/plataforma-notas-fiscais), com nomes e dados fictícios.
+
 ## Como era antes
 
 As notas chegavam por e-mail. Alguém abria cada PDF, digitava número, fornecedor, valor e vencimento numa planilha e tinha que lembrar o que já tinha ido para pagamento. Dava para prever onde ia dar errado: nota esquecida até vencer, o mesmo boleto lançado duas vezes por pessoas diferentes, e ninguém sabendo quem mexeu em quê.
@@ -42,6 +44,23 @@ Essa é a parte de que mais me orgulho, porque tudo isso aconteceu de verdade, c
 
 Nenhum documento some em silêncio: se não der para ler, vira uma pendência com o motivo escrito. Quando o sistema não tem certeza de qual nota um boleto paga, ele pergunta em vez de chutar. E o histórico de alterações não pode ser apagado, porque o próprio banco não deixa.
 
+## Novembro de 2026: aprovação própria e fim do Monday.com
+
+Em 15 dias, as aprovações saíram do Monday.com e passaram para dentro do sistema.
+
+- **Aprovação em 11 etapas**, com regras no banco. Cada ação é uma função do Postgres que confere perfil, etapa, campos obrigatórios e versão, e grava o histórico.
+- **Contratos com saldo**, **compras** com prazos e indicadores, **projetos** e um painel próprio para as notas de um pagador externo.
+- **Escrituração** saindo do próprio painel, por regras de unidade, natureza e pagador. O retorno do robô de aprovação do ERP entra sozinho na nota.
+- **Migração sem parar o trabalho:**
+  - espelhos dos quadros no banco;
+  - auditoria de paridade;
+  - cópia dos arquivos;
+  - backups e pontos de retorno;
+  - corte completo no dia 19/11.
+- Os três painéis ficaram num endereço só, e o sistema foi entregue ao responsável seguinte com documentação completa.
+
+Detalhes em [como foi a migração](https://github.com/Taveshu19/plataforma-notas-fiscais/blob/main/docs/12-migracao.md) e na [linha do tempo](https://github.com/Taveshu19/plataforma-notas-fiscais/blob/main/docs/14-linha-do-tempo.md).
+
 ## O que ainda não está bom
 
-O painel só recebe notas enquanto alguém está com ele aberto no Chrome ou no Edge. Ainda chegam arquivos que não são notas, e a equipe remove à mão; estou testando a IA para filtrar isso. E o painel não tem testes automatizados; só as rotinas de conferência têm.
+O painel só recebe notas enquanto alguém está com ele aberto no Chrome ou no Edge. Ainda chegam arquivos que não são notas, e a equipe remove à mão; estou testando a IA para filtrar isso. As regras de aprovação, compras e do painel da TAG têm 48 testes automatizados, mas o painel de lançamento original ainda depende de roteiros de conferência no navegador.
