@@ -39,6 +39,9 @@ Experimentos que rodam no navegador, cada um refeito do zero a partir de uma ide
 - **[Avanço de obra em 3D](https://taveshu19.github.io/portfolio-ia/#/obra-3d):** a obra cresce conforme o percentual executado de cada pavimento.
 - **[Contas a pagar em 3D](https://taveshu19.github.io/portfolio-ia/#/contas-3d):** colunas por fornecedor e mês, coloridas por status, com filtro.
 - **[Esteira 3D de notas fiscais](https://taveshu19.github.io/portfolio-ia/#/esteira-notas):** o caminho da nota do e-mail à escrituração, com desvio para revisão humana.
+- **[Armazém 3D](https://taveshu19.github.io/portfolio-ia/#/armazem-3d):** gêmeo digital de estoque, com busca e simulação de entrada.
+- **[Assistente 3D que fala](https://taveshu19.github.io/portfolio-ia/#/avatar-assistente):** avatar com voz que responde sobre os projetos.
+- **[Globo de entregas](https://taveshu19.github.io/portfolio-ia/#/globo-entregas):** rotas e volume por cidade num globo.
 - **[Partículas controladas pela mão](https://taveshu19.github.io/portfolio-ia/#/particulas-mao):** interface sem toque com MediaPipe.
 - **[Nave Estelar](https://taveshu19.github.io/portfolio-ia/#/nave-estelar):** jogo 3D completo em um arquivo.
 - **[Galáxia Sonora](https://taveshu19.github.io/portfolio-ia/#/galaxia-sonora):** shader com música sintetizada em código.
