@@ -6,7 +6,7 @@ Aqui estão os projetos que construí. A maior parte foi feita para a empresa on
 
 - **Código público para consulta:** [Plataforma de Notas Fiscais](https://github.com/Taveshu19/plataforma-notas-fiscais), com nomes e dados fictícios, 15 documentos técnicos e [demonstração ao vivo](https://taveshu19.github.io/plataforma-notas-fiscais/).
 - **Site interativo:** [https://taveshu19.github.io/portfolio-ia/](https://taveshu19.github.io/portfolio-ia/): cada projeto abre num painel, com demonstrações ao vivo e experimentos 3D. Código em [portfolio-ia](https://github.com/Taveshu19/portfolio-ia).
-- **Código aberto:** [Plataforma de Medição](https://github.com/Taveshu19/plataforma-medicao), um projeto pessoal.
+- **Código aberto:** [Plataforma de Medição](https://github.com/Taveshu19/plataforma-medicao), um projeto pessoal, protótipo concluído e em pausa.
 
 📫 gustavossouza0109@gmail.com · [LinkedIn](https://www.linkedin.com/in/gustavo-oliveira-5b0a28321/)
 
