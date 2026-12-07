@@ -5,6 +5,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e trabalho com dados e aut
 Aqui estão os projetos que construí. A maior parte foi feita para a empresa onde trabalho e lida com notas fiscais. Em cada caso, mostro o problema, como resolvi, as decisões que tomei e o que deu errado no caminho.
 
 - **Código público para consulta:** [Plataforma de Notas Fiscais](https://github.com/Taveshu19/plataforma-notas-fiscais), com nomes e dados fictícios, 15 documentos técnicos e [demonstração ao vivo](https://taveshu19.github.io/plataforma-notas-fiscais/).
+- **Site interativo:** [https://taveshu19.github.io/portfolio-ia/](https://taveshu19.github.io/portfolio-ia/): cada projeto abre num painel, com demonstrações ao vivo e experimentos 3D. Código em [portfolio-ia](https://github.com/Taveshu19/portfolio-ia).
 - **Código aberto:** [Plataforma de Medição](https://github.com/Taveshu19/plataforma-medicao), um projeto pessoal.
 
 📫 gustavossouza0109@gmail.com · [LinkedIn](https://www.linkedin.com/in/gustavo-oliveira-5b0a28321/)
@@ -31,6 +32,17 @@ Vários agentes de IA trabalhando em paralelo pelo terminal, e como eu organizo 
 **[Plataforma de Medição de Empreiteiros](casos/06-plataforma-de-medicao.md)**
 Projeto pessoal em Next.js e Supabase, com código aberto e testes.
 
+## Laboratório de projetos 3D com IA
+
+Experimentos que rodam no navegador, cada um refeito do zero a partir de uma ideia vista em vídeo (a fonte fica citada) e pensado para um uso prático. Abertos [no site](https://taveshu19.github.io/portfolio-ia/#/obra-3d).
+
+- **[Avanço de obra em 3D](https://taveshu19.github.io/portfolio-ia/#/obra-3d):** a obra cresce conforme o percentual executado de cada pavimento.
+- **[Contas a pagar em 3D](https://taveshu19.github.io/portfolio-ia/#/contas-3d):** colunas por fornecedor e mês, coloridas por status, com filtro.
+- **[Esteira 3D de notas fiscais](https://taveshu19.github.io/portfolio-ia/#/esteira-notas):** o caminho da nota do e-mail à escrituração, com desvio para revisão humana.
+- **[Partículas controladas pela mão](https://taveshu19.github.io/portfolio-ia/#/particulas-mao):** interface sem toque com MediaPipe.
+- **[Nave Estelar](https://taveshu19.github.io/portfolio-ia/#/nave-estelar):** jogo 3D completo em um arquivo.
+- **[Galáxia Sonora](https://taveshu19.github.io/portfolio-ia/#/galaxia-sonora):** shader com música sintetizada em código.
+
 ## Projetos que posso desenvolver
 
 - Leitura e validação de documentos com IA, com revisão de exceções.
@@ -45,5 +57,5 @@ Para conversar sobre um projeto: [LinkedIn](https://www.linkedin.com/in/gustavo-
 IA: Claude, Gemini e GPT em produção, function calling, saída estruturada, MCP, Claude Code, Codex, Antigravity, OpenCode e Hermes.
 Banco e backend: PostgreSQL e Supabase, SQL Server, MySQL, Python, TypeScript.
 Integração: Power Automate, SharePoint, Monday.com, TOTVS Datasul, GitHub Actions.
-Front: Next.js, React, Tailwind, HTML, CSS e JavaScript.
+Front: Next.js, React, Tailwind, HTML, CSS e JavaScript; 3D no navegador com Three.js, WebGL e GLSL; MediaPipe.
 Dados: Power BI, Excel, Apache Hop.
